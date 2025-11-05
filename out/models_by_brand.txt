@@ -1,0 +1,1378 @@
+Using CSV file: D:\BI\Decision-support-for-production-and-sales-of-cars-\dates\data.csv
+
+brand alfa-romeo
+Alfa Romeo
+Alfa Romeo 145
+Alfa Romeo 146
+Alfa Romeo 147
+Alfa Romeo 155
+Alfa Romeo 156
+Alfa Romeo 159
+Alfa Romeo 164
+Alfa Romeo 166
+Alfa Romeo 4C
+Alfa Romeo 8C
+Alfa Romeo Alfa 6
+Alfa Romeo Brera
+Alfa Romeo GT
+Alfa Romeo GTV
+Alfa Romeo Giulia
+Alfa Romeo Giulietta
+Alfa Romeo MiTo
+Alfa Romeo Spider
+Alfa Romeo Sportwagon
+Alfa Romeo Stelvio
+Alfa Romeo Tonale
+
+brand aston-martin
+Aston Martin
+Aston Martin DB11
+Aston Martin DB7
+Aston Martin DB9
+Aston Martin DBS
+Aston Martin DBX
+Aston Martin Lagonda
+Aston Martin Rapide
+Aston Martin V8
+Aston Martin Vanquish
+Aston Martin Vantage
+Aston Martin Virage
+
+brand audi
+Audi
+Audi 50
+Audi 80
+Audi A1
+Audi A2
+Audi A3
+Audi A4
+Audi A4 allroad
+Audi A5
+Audi A6
+Audi A6 allroad
+Audi A7
+Audi A8
+Audi Allroad
+Audi Cabriolet
+Audi Q2
+Audi Q3
+Audi Q4 e-tron
+Audi Q5
+Audi Q7
+Audi Q8
+Audi Q8 e-tron
+Audi QUATTRO
+Audi R8
+Audi RS
+Audi RS Q3
+Audi RS Q8
+Audi RS3
+Audi RS4
+Audi RS5
+Audi RS6
+Audi RS7
+Audi S1
+Audi S3
+Audi S4
+Audi S5
+Audi S6
+Audi S7
+Audi S8
+Audi SQ2
+Audi SQ5
+Audi SQ7
+Audi SQ8
+Audi TT
+Audi TT RS
+Audi TTS
+Audi e-tron
+Audi e-tron GT
+
+brand bentley
+Bentley
+Bentley Arnage
+Bentley Azure
+Bentley Bentayga
+Bentley Brooklands
+Bentley Continental
+Bentley Continental GT
+Bentley Continental GTC
+Bentley Flying Spur
+Bentley Mulsanne
+Bentley Turbo R
+
+brand bmw
+BMW 114
+BMW 116
+BMW 118
+BMW 120
+BMW 123
+BMW 125
+BMW 128
+BMW 130
+BMW 135
+BMW 140
+BMW 1er M Coupé
+BMW 214
+BMW 216
+BMW 218
+BMW 220
+BMW 223
+BMW 225
+BMW 228
+BMW 230
+BMW 235
+BMW 240
+BMW 316
+BMW 318
+BMW 320
+BMW 323
+BMW 325
+BMW 328
+BMW 330
+BMW 335
+BMW 340
+BMW 418
+BMW 420
+BMW 425
+BMW 428
+BMW 430
+BMW 435
+BMW 440
+BMW 518
+BMW 520
+BMW 523
+BMW 525
+BMW 528
+BMW 530
+BMW 535
+BMW 540
+BMW 545
+BMW 550
+BMW 620
+BMW 630
+BMW 635
+BMW 640
+BMW 645
+BMW 650
+BMW 725
+BMW 728
+BMW 730
+BMW 735
+BMW 740
+BMW 745
+BMW 750
+BMW 760
+BMW 840
+BMW 850
+BMW Active Hybrid 3
+BMW Active Hybrid 7
+BMW M1
+BMW M2
+BMW M3
+BMW M4
+BMW M5
+BMW M550
+BMW M6
+BMW M8
+BMW M850
+BMW X1
+BMW X2
+BMW X2 M
+BMW X3
+BMW X3 M
+BMW X4
+BMW X4 M
+BMW X5
+BMW X5 M
+BMW X6
+BMW X6 M
+BMW X7
+BMW X7 M
+BMW XM
+BMW Z3
+BMW Z3 M
+BMW Z4
+BMW Z4 M
+BMW Z8
+BMW i3
+BMW i4
+BMW i5
+BMW i7
+BMW i8
+BMW iX
+BMW iX1
+BMW iX3
+
+brand cadillac
+Cadillac ATS
+Cadillac BLS
+Cadillac CT6
+Cadillac CTS
+Cadillac Eldorado
+Cadillac Escalade
+Cadillac SRX
+Cadillac STS
+Cadillac Seville
+Cadillac XT4
+Cadillac XT5
+Cadillac XT6
+
+brand chevrolet
+Chevrolet 2500
+Chevrolet Aveo
+Chevrolet Blazer
+Chevrolet Bolt
+Chevrolet C1500
+Chevrolet Camaro
+Chevrolet Captiva
+Chevrolet Chevy Van
+Chevrolet Colorado
+Chevrolet Corvette
+Chevrolet Cruze
+Chevrolet Express
+Chevrolet Kalos
+Chevrolet Matiz
+Chevrolet Orlando
+Chevrolet Silverado
+Chevrolet Spark
+Chevrolet Suburban
+Chevrolet Tahoe
+Chevrolet Trailblazer
+Chevrolet Trax
+
+brand chrysler
+Chrysler 200
+Chrysler Pacifica
+Chrysler Ram Van
+
+brand citroen
+Citroen Ami
+Citroen Berlingo
+Citroen C-Crosser
+Citroen C-Elysée
+Citroen C-Zero
+Citroen C1
+Citroen C2
+Citroen C3
+Citroen C3 Aircross
+Citroen C3 Picasso
+Citroen C35
+Citroen C4
+Citroen C4 Aircross
+Citroen C4 Cactus
+Citroen C4 Picasso
+Citroen C4 SpaceTourer
+Citroen C5
+Citroen C5 Aircross
+Citroen C5 X
+Citroen C6
+Citroen C8
+Citroen DS
+Citroen DS3
+Citroen DS4
+Citroen DS5
+Citroen E-C4 Electric
+Citroen E-C4 X
+Citroen Grand C4 Picasso
+Citroen Grand C4 SpaceTourer
+Citroen Jumper
+Citroen Jumpy
+Citroen Nemo
+Citroen Spacetourer
+Citroen Xantia
+Citroen Xsara
+Citroen Xsara Picasso
+
+brand dacia
+Dacia Dokker
+Dacia Duster
+Dacia Jogger
+Dacia Lodgy
+Dacia Logan
+Dacia Pick Up
+Dacia Sandero
+Dacia Spring
+
+brand daewoo
+Daewoo Espero
+Daewoo Evanda
+Daewoo Kalos
+Daewoo Lacetti
+Daewoo Lanos
+Daewoo Matiz
+Daewoo Nubira
+Daewoo Rezzo
+Daewoo Tacuma
+
+brand daihatsu
+Daihatsu Applause
+Daihatsu Charade
+Daihatsu Copen
+Daihatsu Cuore
+Daihatsu Materia
+Daihatsu Move
+Daihatsu Sirion
+Daihatsu Terios
+Daihatsu Trevis
+Daihatsu YRV
+
+brand dodge
+Dodge Avenger
+Dodge Caliber
+Dodge Challenger
+Dodge Charger
+Dodge Durango
+Dodge Grand Caravan
+Dodge Journey
+Dodge Nitro
+Dodge RAM
+
+brand ferrari
+Ferrari 296
+Ferrari 348
+Ferrari 360
+Ferrari 430 Scuderia
+Ferrari 456
+Ferrari 458
+Ferrari 488
+Ferrari 512
+Ferrari 550
+Ferrari 575
+Ferrari 599
+Ferrari 612
+Ferrari 812
+Ferrari California
+Ferrari F12
+Ferrari F355
+Ferrari F430
+Ferrari F8 Spider
+Ferrari F8 Tributo
+Ferrari FF
+Ferrari GTC4 Lusso
+Ferrari Mondial
+Ferrari Portofino
+Ferrari Roma
+Ferrari SF90 Spider
+Ferrari SF90 Stradale
+
+brand fiat
+Fiat 124 Spider
+Fiat 500
+Fiat 500C
+Fiat 500L
+Fiat 500X
+Fiat 500e
+Fiat 595 Abarth
+Fiat Bravo
+Fiat Croma
+Fiat Doblo
+Fiat Ducato
+Fiat E-Doblo
+Fiat Fiorino
+Fiat Freemont
+Fiat Fullback
+Fiat Grande Punto
+Fiat Idea
+Fiat Linea
+Fiat Multipla
+Fiat New Panda
+Fiat Panda
+Fiat Punto
+Fiat Punto Evo
+Fiat Qubo
+Fiat Scudo
+Fiat Sedici
+Fiat Seicento
+Fiat Stilo
+Fiat Strada
+Fiat Talento
+Fiat Tipo
+Fiat Ulysse
+
+brand ford
+Ford B-Max
+Ford Bronco
+Ford C-Max
+Ford Courier
+Ford Crown
+Ford E-Transit
+Ford EcoSport
+Ford Edge
+Ford Escort
+Ford Expedition
+Ford Explorer
+Ford F 150
+Ford F 250
+Ford F 350
+Ford Fiesta
+Ford Flex
+Ford Focus
+Ford Focus C-Max
+Ford Focus CC
+Ford Fusion
+Ford GT
+Ford Galaxy
+Ford Gran Torino
+Ford Grand C-Max
+Ford Grand Tourneo
+Ford Ka/Ka+
+Ford Kuga
+Ford M
+Ford Maverick
+Ford Mondeo
+Ford Mustang
+Ford Mustang Mach-E
+Ford Probe
+Ford Puma
+Ford Ranger
+Ford Ranger Raptor
+Ford S-Max
+Ford Streetka
+Ford Taurus
+Ford Tourneo
+Ford Tourneo Connect
+Ford Tourneo Courier
+Ford Tourneo Custom
+Ford Transit
+Ford Transit Bus
+Ford Transit Connect
+Ford Transit Courier
+Ford Transit Custom
+Ford Windstar
+
+brand honda
+Honda Accord
+Honda CR-V
+Honda Civic
+Honda HR-V
+Honda Insight
+Honda Jazz
+Honda NSX
+Honda Odyssey
+Honda Stream
+Honda e
+
+brand hyundai
+Hyundai ACCENT
+Hyundai Atos
+Hyundai BAYON
+Hyundai Coupe
+Hyundai ELANTRA
+Hyundai Genesis
+Hyundai Genesis Coupe
+Hyundai Getz
+Hyundai Grand Santa Fe
+Hyundai H 350
+Hyundai H-1
+Hyundai IONIQ
+Hyundai IONIQ 5
+Hyundai IONIQ 6
+Hyundai KONA
+Hyundai KONA Elektro
+Hyundai Matrix
+Hyundai NEXO
+Hyundai SANTA FE
+Hyundai SONATA
+Hyundai STARIA
+Hyundai TUCSON
+Hyundai Terracan
+Hyundai VELOSTER
+Hyundai i10
+Hyundai i20
+Hyundai i30
+Hyundai i40
+Hyundai iX20
+Hyundai iX35
+Hyundai iX55
+
+brand infiniti
+Infiniti EX30
+Infiniti EX35
+Infiniti EX37
+Infiniti FX
+Infiniti G37
+Infiniti M30
+Infiniti M35
+Infiniti M37
+Infiniti Q30
+Infiniti Q50
+Infiniti Q60
+Infiniti Q70
+Infiniti QX30
+Infiniti QX50
+Infiniti QX60
+Infiniti QX70
+Infiniti QX80
+
+brand isuzu
+
+Isuzu D-Max
+Isuzu Trooper
+
+brand jaguar
+Jaguar E-Pace
+Jaguar F-Pace
+Jaguar F-Type
+Jaguar I-Pace
+Jaguar X-Type
+Jaguar XE
+Jaguar XF
+Jaguar XJ
+Jaguar XK
+Jaguar XKR
+
+brand jeep
+Jeep Avenger
+Jeep Cherokee
+Jeep Commander
+Jeep Compass
+Jeep Gladiator
+Jeep Grand Cherokee
+Jeep Patriot
+Jeep Renegade
+Jeep Wagoneer
+Jeep Wrangler
+
+brand kia
+Kia Carens
+Kia Carnival
+Kia Ceed / cee'd
+Kia Ceed SW / cee'd SW
+Kia Cerato
+Kia EV6
+Kia Joice
+Kia Niro
+Kia Opirus
+Kia Optima
+Kia Picanto
+Kia ProCeed / pro_cee'd
+Kia Rio
+Kia Shuma
+Kia Sorento
+Kia Soul
+Kia Sportage
+Kia Stinger
+Kia Stonic
+Kia Venga
+Kia XCeed
+Kia e-Niro
+
+brand lada
+Lada 111
+Lada 4x4
+Lada Granta
+Lada Kalina
+Lada Niva
+Lada Nova
+Lada Priora
+Lada Taiga
+Lada Urban
+Lada Vesta
+
+brand lamborghini
+Lamborghini Aventador
+Lamborghini Diablo
+Lamborghini Gallardo
+Lamborghini Huracan
+Lamborghini Murciélago
+Lamborghini Urus
+
+brand lancia
+Lancia Dedra
+Lancia Delta
+Lancia Flavia
+Lancia Kappa
+Lancia Lybra
+Lancia MUSA
+Lancia Phedra
+Lancia Thema
+Lancia Thesis
+Lancia Voyager
+Lancia Y
+Lancia Ypsilon
+Lancia ZETA
+
+brand land-rover
+Land Rover Defender
+Land Rover Discovery
+Land Rover Discovery Sport
+Land Rover Freelander
+Land Rover Range Rover
+Land Rover Range Rover Evoque
+Land Rover Range Rover Sport
+Land Rover Range Rover Velar
+
+brand maserati
+Maserati 3200
+Maserati 4200
+Maserati Coupe
+Maserati Ghibli
+Maserati GranCabrio
+Maserati GranSport
+Maserati GranTurismo
+Maserati Grecale
+Maserati Levante
+Maserati MC20
+Maserati Quattroporte
+Maserati Spyder
+
+brand mazda
+Mazda 2
+Mazda 3
+Mazda 323
+Mazda 5
+Mazda 6
+Mazda BT-50
+Mazda CX-3
+Mazda CX-30
+Mazda CX-5
+Mazda CX-60
+Mazda CX-7
+Mazda CX-9
+Mazda MX-30
+Mazda MX-5
+Mazda RX-8
+Mazda Tribute
+
+brand mercedes-benz
+Mercedes-Benz 170
+Mercedes-Benz 180
+Mercedes-Benz 200
+Mercedes-Benz 220
+Mercedes-Benz 230
+Mercedes-Benz 240
+Mercedes-Benz 250
+Mercedes-Benz 280
+Mercedes-Benz 300
+Mercedes-Benz 320
+Mercedes-Benz 350
+Mercedes-Benz 500
+Mercedes-Benz 600
+Mercedes-Benz A 140
+Mercedes-Benz A 150
+Mercedes-Benz A 160
+Mercedes-Benz A 170
+Mercedes-Benz A 180
+Mercedes-Benz A 190
+Mercedes-Benz A 200
+Mercedes-Benz A 210
+Mercedes-Benz A 220
+Mercedes-Benz A 250
+Mercedes-Benz A 35 AMG
+Mercedes-Benz A 45 AMG
+Mercedes-Benz AMG GT
+Mercedes-Benz Atego
+Mercedes-Benz B 150
+Mercedes-Benz B 160
+Mercedes-Benz B 170
+Mercedes-Benz B 180
+Mercedes-Benz B 200
+Mercedes-Benz B 220
+Mercedes-Benz B 250
+Mercedes-Benz B Electric Drive
+Mercedes-Benz C 160
+Mercedes-Benz C 180
+Mercedes-Benz C 200
+Mercedes-Benz C 220
+Mercedes-Benz C 230
+Mercedes-Benz C 240
+Mercedes-Benz C 250
+Mercedes-Benz C 270
+Mercedes-Benz C 280
+Mercedes-Benz C 300
+Mercedes-Benz C 32 AMG
+Mercedes-Benz C 320
+Mercedes-Benz C 350
+Mercedes-Benz C 36 AMG
+Mercedes-Benz C 400
+Mercedes-Benz C 43 AMG
+Mercedes-Benz C 450
+Mercedes-Benz C 55 AMG
+Mercedes-Benz C 63 AMG
+Mercedes-Benz CE 220
+Mercedes-Benz CE 300
+Mercedes-Benz CL
+Mercedes-Benz CL 180
+Mercedes-Benz CL 200
+Mercedes-Benz CL 220
+Mercedes-Benz CL 420
+Mercedes-Benz CL 500
+Mercedes-Benz CL 55 AMG
+Mercedes-Benz CL 600
+Mercedes-Benz CL 63 AMG
+Mercedes-Benz CL 65 AMG
+Mercedes-Benz CLA 180
+Mercedes-Benz CLA 200
+Mercedes-Benz CLA 220
+Mercedes-Benz CLA 250
+Mercedes-Benz CLA 35 AMG
+Mercedes-Benz CLA 45 AMG
+Mercedes-Benz CLC
+Mercedes-Benz CLK
+Mercedes-Benz CLK 200
+Mercedes-Benz CLK 220
+Mercedes-Benz CLK 230
+Mercedes-Benz CLK 240
+Mercedes-Benz CLK 270
+Mercedes-Benz CLK 280
+Mercedes-Benz CLK 320
+Mercedes-Benz CLK 350
+Mercedes-Benz CLK 430
+Mercedes-Benz CLK 500
+Mercedes-Benz CLK 55 AMG
+Mercedes-Benz CLK 63 AMG
+Mercedes-Benz CLS
+Mercedes-Benz CLS 220
+Mercedes-Benz CLS 250
+Mercedes-Benz CLS 280
+Mercedes-Benz CLS 300
+Mercedes-Benz CLS 320
+Mercedes-Benz CLS 350
+Mercedes-Benz CLS 400
+Mercedes-Benz CLS 450
+Mercedes-Benz CLS 500
+Mercedes-Benz CLS 53 AMG
+Mercedes-Benz CLS 55 AMG
+Mercedes-Benz CLS 63 AMG
+Mercedes-Benz Citan
+Mercedes-Benz E 200
+Mercedes-Benz E 220
+Mercedes-Benz E 230
+Mercedes-Benz E 240
+Mercedes-Benz E 250
+Mercedes-Benz E 270
+Mercedes-Benz E 280
+Mercedes-Benz E 290
+Mercedes-Benz E 300
+Mercedes-Benz E 320
+Mercedes-Benz E 350
+Mercedes-Benz E 36 AMG
+Mercedes-Benz E 400
+Mercedes-Benz E 420
+Mercedes-Benz E 43 AMG
+Mercedes-Benz E 430
+Mercedes-Benz E 450
+Mercedes-Benz E 50 AMG
+Mercedes-Benz E 500
+Mercedes-Benz E 53 AMG
+Mercedes-Benz E 55 AMG
+Mercedes-Benz E 550
+Mercedes-Benz E 63 AMG
+Mercedes-Benz EQA
+Mercedes-Benz EQA 250
+Mercedes-Benz EQA 300
+Mercedes-Benz EQA 350
+Mercedes-Benz EQB 250
+Mercedes-Benz EQB 300
+Mercedes-Benz EQB 350
+Mercedes-Benz EQC 400
+Mercedes-Benz EQE 300
+Mercedes-Benz EQE 350
+Mercedes-Benz EQE 43
+Mercedes-Benz EQE 500
+Mercedes-Benz EQE 53
+Mercedes-Benz EQS
+Mercedes-Benz EQV 300
+Mercedes-Benz G
+Mercedes-Benz G 230
+Mercedes-Benz G 270
+Mercedes-Benz G 280
+Mercedes-Benz G 290
+Mercedes-Benz G 300
+Mercedes-Benz G 320
+Mercedes-Benz G 350
+Mercedes-Benz G 400
+Mercedes-Benz G 500
+Mercedes-Benz G 55 AMG
+Mercedes-Benz G 63 AMG
+Mercedes-Benz G 65 AMG
+Mercedes-Benz GL 320
+Mercedes-Benz GL 350
+Mercedes-Benz GL 400
+Mercedes-Benz GL 420
+Mercedes-Benz GL 450
+Mercedes-Benz GL 500
+Mercedes-Benz GL 63 AMG
+Mercedes-Benz GLA 180
+Mercedes-Benz GLA 200
+Mercedes-Benz GLA 220
+Mercedes-Benz GLA 250
+Mercedes-Benz GLA 35 AMG
+Mercedes-Benz GLA 45 AMG
+Mercedes-Benz GLB 180
+Mercedes-Benz GLB 200
+Mercedes-Benz GLB 220
+Mercedes-Benz GLB 250
+Mercedes-Benz GLB 35 AMG
+Mercedes-Benz GLC 200
+Mercedes-Benz GLC 220
+Mercedes-Benz GLC 250
+Mercedes-Benz GLC 300
+Mercedes-Benz GLC 350
+Mercedes-Benz GLC 400
+Mercedes-Benz GLC 43 AMG
+Mercedes-Benz GLC 63 AMG
+Mercedes-Benz GLE 250
+Mercedes-Benz GLE 300
+Mercedes-Benz GLE 350
+Mercedes-Benz GLE 400
+Mercedes-Benz GLE 43 AMG
+Mercedes-Benz GLE 450
+Mercedes-Benz GLE 500
+Mercedes-Benz GLE 53 AMG
+Mercedes-Benz GLE 580
+Mercedes-Benz GLE 63 AMG
+Mercedes-Benz GLK 200
+Mercedes-Benz GLK 220
+Mercedes-Benz GLK 250
+Mercedes-Benz GLK 280
+Mercedes-Benz GLK 300
+Mercedes-Benz GLK 320
+Mercedes-Benz GLK 350
+Mercedes-Benz GLS 350
+Mercedes-Benz GLS 400
+Mercedes-Benz GLS 450
+Mercedes-Benz GLS 500
+Mercedes-Benz GLS 580
+Mercedes-Benz GLS 600
+Mercedes-Benz GLS 63 AMG
+Mercedes-Benz ML 250
+Mercedes-Benz ML 270
+Mercedes-Benz ML 280
+Mercedes-Benz ML 300
+Mercedes-Benz ML 320
+Mercedes-Benz ML 350
+Mercedes-Benz ML 400
+Mercedes-Benz ML 420
+Mercedes-Benz ML 430
+Mercedes-Benz ML 450
+Mercedes-Benz ML 500
+Mercedes-Benz ML 55 AMG
+Mercedes-Benz ML 63 AMG
+Mercedes-Benz Marco Polo
+Mercedes-Benz Maybach S-Klasse
+Mercedes-Benz R 280
+Mercedes-Benz R 300
+Mercedes-Benz R 320
+Mercedes-Benz R 350
+Mercedes-Benz R 500
+Mercedes-Benz R 63 AMG
+Mercedes-Benz S 250
+Mercedes-Benz S 260
+Mercedes-Benz S 280
+Mercedes-Benz S 300
+Mercedes-Benz S 320
+Mercedes-Benz S 350
+Mercedes-Benz S 400
+Mercedes-Benz S 420
+Mercedes-Benz S 430
+Mercedes-Benz S 450
+Mercedes-Benz S 500
+Mercedes-Benz S 55 AMG
+Mercedes-Benz S 550
+Mercedes-Benz S 560
+Mercedes-Benz S 560 E
+Mercedes-Benz S 580
+Mercedes-Benz S 600
+Mercedes-Benz S 63 AMG
+Mercedes-Benz S 65 AMG
+Mercedes-Benz S 650
+Mercedes-Benz S 680
+Mercedes-Benz SL 280
+Mercedes-Benz SL 300
+Mercedes-Benz SL 320
+Mercedes-Benz SL 350
+Mercedes-Benz SL 400
+Mercedes-Benz SL 43 AMG
+Mercedes-Benz SL 450
+Mercedes-Benz SL 500
+Mercedes-Benz SL 55 AMG
+Mercedes-Benz SL 600
+Mercedes-Benz SL 63 AMG
+Mercedes-Benz SL 65 AMG
+Mercedes-Benz SLC 180
+Mercedes-Benz SLC 200
+Mercedes-Benz SLC 250
+Mercedes-Benz SLC 300
+Mercedes-Benz SLC 43 AMG
+Mercedes-Benz SLK
+Mercedes-Benz SLK 200
+Mercedes-Benz SLK 230
+Mercedes-Benz SLK 250
+Mercedes-Benz SLK 280
+Mercedes-Benz SLK 300
+Mercedes-Benz SLK 32 AMG
+Mercedes-Benz SLK 320
+Mercedes-Benz SLK 350
+Mercedes-Benz SLK 55 AMG
+Mercedes-Benz SLR
+Mercedes-Benz SLS
+Mercedes-Benz Sprinter
+Mercedes-Benz T-Class
+Mercedes-Benz V
+Mercedes-Benz V 200
+Mercedes-Benz V 220
+Mercedes-Benz V 230
+Mercedes-Benz V 250
+Mercedes-Benz V 280
+Mercedes-Benz V 300
+Mercedes-Benz Vaneo
+Mercedes-Benz Vario
+Mercedes-Benz Viano
+Mercedes-Benz Vito
+Mercedes-Benz X 220
+Mercedes-Benz X 250
+Mercedes-Benz X 350
+
+brand mini
+MINI Cooper Cabrio
+MINI Cooper Clubman
+MINI Cooper Countryman
+MINI Cooper Coupe
+MINI Cooper D
+MINI Cooper D Cabrio
+MINI Cooper D Clubman
+MINI Cooper D Countryman
+MINI Cooper Paceman
+MINI Cooper Roadster
+MINI Cooper S
+MINI Cooper S Cabrio
+MINI Cooper S Clubman
+MINI Cooper S Countryman
+MINI Cooper S Coupe
+MINI Cooper S Paceman
+MINI Cooper S Roadster
+MINI Cooper SD
+MINI Cooper SD Cabrio
+MINI Cooper SD Clubman
+MINI Cooper SD Countryman
+MINI Cooper SD Coupe
+MINI Cooper SD Paceman
+MINI Cooper SD Roadster
+MINI Cooper SE
+MINI Cooper SE Countryman
+MINI John Cooper Works
+MINI John Cooper Works Cabrio
+MINI John Cooper Works Clubman
+MINI John Cooper Works Countryman
+MINI John Cooper Works Paceman
+MINI John Cooper Works Roadster
+MINI One
+MINI One Cabrio
+MINI One Clubman
+MINI One Countryman
+MINI One D
+MINI One D Clubman
+MINI One D Countryman
+
+brand mitsubishi
+Mitsubishi ASX
+Mitsubishi Carisma
+Mitsubishi Colt
+Mitsubishi Eclipse
+Mitsubishi Eclipse Cross
+Mitsubishi Galant
+Mitsubishi Grandis
+Mitsubishi I-MiEV
+Mitsubishi L200
+Mitsubishi Lancer
+Mitsubishi Outlander
+Mitsubishi Pajero
+Mitsubishi Space Gear
+Mitsubishi Space Runner
+Mitsubishi Space Star
+
+brand nissan
+Nissan 350Z
+Nissan 370Z
+Nissan Almera
+Nissan Almera Tino
+Nissan Ariya
+Nissan Cabstar
+Nissan E-NV200
+Nissan Evalia
+Nissan Frontier
+Nissan GT-R
+Nissan Interstar
+Nissan Juke
+Nissan Kubistar
+Nissan Leaf
+Nissan Micra
+Nissan Murano
+Nissan NP300
+Nissan NV200
+Nissan NV250
+Nissan NV300
+Nissan NV400
+Nissan Navara
+Nissan Note
+Nissan Pathfinder
+Nissan Patrol
+Nissan Pick Up
+Nissan Pixo
+Nissan Primastar
+Nissan Primera
+Nissan Pulsar
+Nissan Qashqai
+Nissan Qashqai+2
+Nissan Serena
+Nissan Terrano
+Nissan Tiida
+Nissan Titan
+Nissan Townstar
+Nissan Townstar EV
+Nissan X-Trail
+
+brand opel
+Opel Adam
+Opel Agila
+Opel Ampera
+Opel Ampera-E
+Opel Antara
+Opel Astra
+Opel Campo
+Opel Cascada
+Opel Combo
+Opel Combo Life
+Opel Combo-e Life
+Opel Corsa
+Opel Corsa-e
+Opel Crossland
+Opel Crossland X
+Opel Frontera
+Opel GT
+Opel Grandland
+Opel Grandland X
+Opel Insignia
+Opel Karl
+Opel Meriva
+Opel Mokka
+Opel Mokka X
+Opel Mokka-E
+Opel Movano
+Opel Omega
+Opel Rocks-e
+Opel Signum
+Opel Speedster
+Opel Tigra
+Opel Vectra
+Opel Vivaro
+Opel Vivaro-e
+Opel Zafira
+Opel Zafira Life
+Opel Zafira Tourer
+
+brand peugeot
+Peugeot 1007
+Peugeot 107
+Peugeot 108
+Peugeot 2008
+Peugeot 206
+Peugeot 207
+Peugeot 208
+Peugeot 3008
+Peugeot 307
+Peugeot 308
+Peugeot 4007
+Peugeot 4008
+Peugeot 406
+Peugeot 407
+Peugeot 408
+Peugeot 5008
+Peugeot 508
+Peugeot 607
+Peugeot 807
+Peugeot Bipper
+Peugeot Boxer
+Peugeot Camper
+Peugeot Expert
+Peugeot Partner
+Peugeot RCZ
+Peugeot Rifter
+Peugeot Traveller
+Peugeot e-2008
+Peugeot e-208
+Peugeot iOn
+
+brand porsche
+Porsche 356
+Porsche 718
+Porsche 718 Spyder
+Porsche 911
+Porsche 918
+Porsche 991
+Porsche 992
+Porsche 993
+Porsche 996
+Porsche 997
+Porsche Boxster
+Porsche Carrera GT
+Porsche Cayenne
+Porsche Cayman
+Porsche Macan
+Porsche Panamera
+Porsche Targa
+Porsche Taycan
+
+brand proton
+Proton 316
+
+brand renault
+Renault Alaskan
+Renault Alpine A110
+Renault Arkana
+Renault Austral
+Renault Captur
+Renault Clio
+Renault Espace
+Renault Express
+Renault Grand Espace
+Renault Grand Modus
+Renault Grand Scenic
+Renault Kadjar
+Renault Kangoo
+Renault Kangoo Z.E.
+Renault Koleos
+Renault Laguna
+Renault Latitude
+Renault Mascott
+Renault Master
+Renault Megane
+Renault Megane E-Tech
+Renault Modus
+Renault R 11
+Renault R 6
+Renault Rapid
+Renault Scenic
+Renault Talisman
+Renault Trafic
+Renault Twingo
+Renault Twizy
+Renault Vel Satis
+Renault Wind
+Renault ZOE
+
+brand rover
+Rover 214
+Rover 25
+Rover 416
+Rover 45
+Rover 620
+Rover 75
+Rover 825
+Rover MINI
+Rover Rover
+Rover Streetwise
+
+brand saab
+Saab 9-3
+Saab 9-4X
+Saab 9-5
+Saab 9-7X
+Saab 900
+Saab 9000
+Saab 93
+
+brand seat
+SEAT Alhambra
+SEAT Altea
+SEAT Altea XL
+SEAT Arona
+SEAT Arosa
+SEAT Ateca
+SEAT Cordoba
+SEAT Exeo
+SEAT Ibiza
+SEAT Leon
+SEAT Leon e-Hybrid
+SEAT Mii
+SEAT Tarraco
+SEAT Toledo
+
+brand skoda
+Skoda 135
+Skoda Citigo
+Skoda Enyaq
+Skoda Fabia
+Skoda Kamiq
+Skoda Karoq
+Skoda Kodiaq
+Skoda Octavia
+Skoda Praktik
+Skoda Rapid/Spaceback
+Skoda Roomster
+Skoda Scala
+Skoda Superb
+Skoda Yeti
+
+brand smart
+smart brabus
+smart city-coupé/city-cabrio
+smart forFour
+smart forTwo
+smart roadster
+smart smart #1
+
+brand ssangyong
+SsangYong Actyon
+SsangYong Korando
+SsangYong Kyron
+SsangYong MUSSO
+SsangYong REXTON
+SsangYong Rodius
+SsangYong Tivoli
+SsangYong XLV
+
+brand toyota
+Toyota 4-Runner
+Toyota Auris
+Toyota Avensis
+Toyota Avensis Verso
+Toyota Aygo
+Toyota Aygo X
+Toyota C-HR
+Toyota Camry
+Toyota Corolla
+Toyota Corolla Cross
+Toyota Corolla Verso
+Toyota Dyna
+Toyota FJ Cruiser
+Toyota GR86
+Toyota GT86
+Toyota Hiace
+Toyota Highlander
+Toyota Hilux
+Toyota Land Cruiser
+Toyota MR 2
+Toyota Mirai
+Toyota Previa
+Toyota Prius
+Toyota Prius+
+Toyota Proace
+Toyota Proace City
+Toyota RAV 4
+Toyota Sienna
+Toyota Supra
+Toyota Tacoma
+Toyota Tundra
+Toyota Urban Cruiser
+Toyota Verso
+Toyota Verso-S
+Toyota Yaris
+Toyota Yaris Cross
+Toyota bZ4X
+Toyota iQ
+
+brand volkswagen
+Volkswagen
+Volkswagen Amarok
+Volkswagen Arteon
+Volkswagen Atlas
+Volkswagen Beetle
+Volkswagen Bora
+Volkswagen Bus
+Volkswagen CC
+Volkswagen Caddy
+Volkswagen Corrado
+Volkswagen Crafter
+Volkswagen Cross Golf
+Volkswagen Cross Touran
+Volkswagen Eos
+Volkswagen Fox
+Volkswagen Golf
+Volkswagen Golf Cabriolet
+Volkswagen Golf GTD
+Volkswagen Golf GTE
+Volkswagen Golf GTI
+Volkswagen Golf Plus
+Volkswagen Golf R
+Volkswagen Golf Sportsvan
+Volkswagen Golf Variant
+Volkswagen Grand California
+Volkswagen ID. Buzz
+Volkswagen ID.3
+Volkswagen ID.4
+Volkswagen ID.5
+Volkswagen Jetta
+Volkswagen Käfer
+Volkswagen LT
+Volkswagen Lupo
+Volkswagen New Beetle
+Volkswagen Passat
+Volkswagen Passat Alltrack
+Volkswagen Passat CC
+Volkswagen Passat Variant
+Volkswagen Phaeton
+Volkswagen Polo
+Volkswagen Polo Cross
+Volkswagen Polo GTI
+Volkswagen Polo R WRC
+Volkswagen Polo Sedan
+Volkswagen Polo Variant
+Volkswagen Scirocco
+Volkswagen Sharan
+Volkswagen T-Cross
+Volkswagen T-Roc
+Volkswagen T2
+Volkswagen T4
+Volkswagen T4 Allstar
+Volkswagen T4 California
+Volkswagen T4 Caravelle
+Volkswagen T4 Kombi
+Volkswagen T4 Multivan
+Volkswagen T5
+Volkswagen T5 California
+Volkswagen T5 Caravelle
+Volkswagen T5 Kombi
+Volkswagen T5 Multivan
+Volkswagen T5 Shuttle
+Volkswagen T5 Transporter
+Volkswagen T6 California
+Volkswagen T6 Caravelle
+Volkswagen T6 Kombi
+Volkswagen T6 Multivan
+Volkswagen T6 Transporter
+Volkswagen T6.1 California
+Volkswagen T6.1 Caravelle
+Volkswagen T6.1 Kombi
+Volkswagen T6.1 Multivan
+Volkswagen T6.1 Transporter
+Volkswagen T7 Multivan
+Volkswagen Taigo
+Volkswagen Tiguan
+Volkswagen Tiguan Allspace
+Volkswagen Touareg
+Volkswagen Touran
+Volkswagen Transporter
+Volkswagen Vento
+Volkswagen XL1
+Volkswagen e-Golf
+Volkswagen e-up!
+Volkswagen up!
+
+brand volvo
+Volvo
+Volvo 850
+Volvo 940
+Volvo C30
+Volvo C40
+Volvo C70
+Volvo S40
+Volvo S60
+Volvo S80
+Volvo S90
+Volvo V40
+Volvo V40 Cross Country
+Volvo V50
+Volvo V60
+Volvo V60 Cross Country
+Volvo V70
+Volvo V90
+Volvo V90 Cross Country
+Volvo XC40
+Volvo XC60
+Volvo XC70
+Volvo XC90
+
+Done.
