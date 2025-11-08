@@ -1,6 +1,6 @@
 import streamlit as st
 from streamlit_option_menu import option_menu
-from pages import regional_sales
+from pages import regional_sales, type_profit_share, page2, page4, page5
 
 # try importing optional pages (user will add them later); fall back to stubs
 try:
@@ -35,7 +35,6 @@ st.markdown("""
 selected = option_menu(
     menu_title=None,
     options=["1", "2", "3", "4", "5"],
-    icons=["house", "bar-chart", "gear", "person", "info-circle"],
     orientation="horizontal",
     default_index=0,  # 👈 face ca "1" să fie selectată implicit
     styles={
@@ -54,22 +53,10 @@ selected = option_menu(
 if selected == "1":
     regional_sales.app()
 elif selected == "2":
-    if page2:
-        page2.app()
-    else:
-        st.write("Pagina 2 nu este implementată încă.")
+    page2.app()
 elif selected == "3":
-    if page3:
-        page3.app()
-    else:
-        st.write("Pagina 3 nu este implementată încă.")
+     type_profit_share.app()
 elif selected == "4":
-    if page4:
-        page4.app()
-    else:
-        st.write("Pagina 4 nu este implementată încă.")
+    page4.app()
 elif selected == "5":
-    if page5:
-        page5.app()
-    else:
-        st.write("Pagina 5 nu este implementată încă.")
+    page5.app()
